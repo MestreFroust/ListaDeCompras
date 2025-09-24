@@ -1,0 +1,40 @@
+
+/* Cor caramelo mais escuro para todos os textos principais */
+h1, p, label, input, button, #contadores, #lista li {
+    color: #B97A56 !important;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin:  20px;
+    background-color: #E5E4E2;
+}
+
+.destaque {
+    color: #FFD59A;
+    font-weight: bold;
+}
+
+
+
+#caixa {
+    width: 200px;
+    height: 100px;
+    border: 1px solid black;
+    margin-top: 10px;
+}
+.concluida {
+    text-decoration: line-through;
+    color: gray;
+
+}
+.btnRemover{
+    margin-left: 10px;
+    color: #FFD59A;
+    cursor: pointer;
+}
+.btnRemover{
+    margin-left: 10px;
+    color: #de0e0e;
+    cursor: pointer;
+}
